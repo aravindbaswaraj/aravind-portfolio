@@ -212,7 +212,7 @@ const HeroSection = () => {
         >
           <motion.span
             variants={itemVariants}
-            className="text-[10px] sm:text-xs font-semibold tracking-[0.22em] text-black uppercase mb-2"
+            className="text-[10px] sm:text-xs font-semibold tracking-[0.22em] text-fg-muted/80 uppercase mb-2"
             style={{ fontFamily: "'Neue Montreal', 'Inter', sans-serif" }}
           >
             HELLO, I'M ARAVIND
@@ -228,16 +228,16 @@ const HeroSection = () => {
           
           <motion.h1
             variants={itemVariants}
-            className="text-4xl sm:text-5xl lg:text-[3.2rem] font-black uppercase leading-[1.05] tracking-tight text-black mb-6"
+            className="text-4xl sm:text-5xl lg:text-[3.2rem] font-black uppercase leading-[1.05] tracking-tight text-fg mb-6"
             style={{ fontFamily: "'AeonikBold', 'Neue Montreal', sans-serif" }}
           >
             UI/UX DESIGNER <br />
-            <span className="text-black font-bold">&amp; WEB DEVELOPER</span>
+            <span className="text-fg-muted/65 font-bold">&amp; WEB DEVELOPER</span>
           </motion.h1>
 
           <motion.p
             variants={itemVariants}
-            className="text-sm sm:text-base text-black font-semibold leading-relaxed mb-8 max-w-[38ch]"
+            className="text-xs sm:text-sm text-fg-muted leading-relaxed mb-8 max-w-[38ch]"
             style={{ fontFamily: "'Neue Montreal', 'Inter', sans-serif" }}
           >
             Designing beyond the interface.<br />
@@ -267,7 +267,7 @@ const HeroSection = () => {
               target="_blank"
               rel="noopener noreferrer"
               download="Aravind_Baswaraj_Resume.pdf"
-              className="text-xs font-semibold text-black hover:text-black/70 flex items-center gap-1.5 pb-0.5 border-b border-current transition-all"
+              className="text-xs font-semibold hover:text-fg/80 flex items-center gap-1.5 pb-0.5 border-b border-current transition-all"
               style={{ fontFamily: "'Neue Montreal', 'Inter', sans-serif" }}
             >
               <span>Download CV</span>
@@ -281,7 +281,7 @@ const HeroSection = () => {
           {/* Social Links on Bottom-Left */}
           <motion.div
             variants={itemVariants}
-            className="flex items-center gap-5 mt-8 text-black"
+            className="flex items-center gap-5 mt-8 text-fg/60"
           >
             <a href="https://www.linkedin.com/in/aravind-baswaraj-865b4924b" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn" className="hover:text-fg transition-colors">
               <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
