@@ -185,13 +185,13 @@ const HeroSection = () => {
         {/* Background Video */}
         <div
           ref={videoContainerRef}
-          className="absolute inset-0 w-full h-full z-0 overflow-hidden bg-black"
+          className="absolute inset-0 w-full h-full z-0 overflow-hidden bg-[#858484]"
         >
           {/* Banner image shown until the hero video is added; the video covers it when present */}
           <img
             src="/banner.png"
             alt="Aravind Baswaraj"
-            className="absolute inset-0 -z-10 w-full h-full object-cover object-center"
+            className="absolute inset-0 -z-10 w-full h-full object-contain object-center"
           />
           <video
             ref={videoRef}

@@ -44,32 +44,32 @@ const PROJECTS = [
 
 const VENTURES = [
   {
-    name: "Corporate & Business Websites",
-    role: "Professional Brand Presence",
-    href: "https://aravindbportfolio.netlify.app/",
-    kind: "Capability",
-    note: "Custom business websites designed with clean sections, service presentations, and SEO best practices.",
+    name: "digital product & ui/ux design",
+    role: "USER-CENTERED PRODUCT EXPERIENCES",
+    href: "",
+    kind: "",
+    note: "Creating intuitive interfaces through research, wireframes, interaction design and high-fidelity prototyping.",
   },
   {
-    name: "SaaS Platforms & Admin Dashboards",
-    role: "Scalable Application Architecture",
-    href: "https://aravindbportfolio.netlify.app/",
-    kind: "Capability",
-    note: "Web apps with user authentication, resource management, database integration, and high performance.",
+    name: "saas & enterprise applications",
+    role: "COMPLEX WORKFLOWS. SIMPLIFIED EXPERIENCES.",
+    href: "",
+    kind: "",
+    note: "Transforming complex business requirements into structured dashboards and seamless product experiences.",
   },
   {
-    name: "AI Applications & Workflow Automation",
-    role: "OpenAI • Chatbots • WhatsApp & CRM",
-    href: null,
-    kind: "Capability",
-    note: "AI agents, smart chatbots, automated CRM pipelines, and intelligent API workflows.",
+    name: "ai-powered product experiences",
+    role: "DESIGNING THE FUTURE OF INTERACTION",
+    href: "",
+    kind: "",
+    note: "Designing conversational interfaces, AI assistants and intelligent workflows that feel effortless.",
   },
   {
-    name: "High-Converting Landing Pages",
-    role: "UI/UX & Performance Optimization",
-    href: null,
-    kind: "Capability",
-    note: "Fast-loading landing pages built to solve real business problems and transform ideas into production applications.",
+    name: "websites & responsive experiences",
+    role: "DESIGN MEETS FRONT-END DEVELOPMENT",
+    href: "",
+    kind: "",
+    note: "Building visually engaging, responsive websites with usability and performance at the core.",
   },
 ];
 
@@ -178,8 +178,8 @@ const Projects = () => {
       </ul>
 
       <div id="ventures" className="pj-head pj-head--secondary">
-        <span className="pj-label">WHAT I BUILD</span>
-        <h2 className="pj-title">products &amp; solutions</h2>
+        <span className="pj-label">What I Do</span>
+        <h2 className="pj-title">MY EXPERTISE ↗</h2>
       </div>
 
       <ul className="pj-list">
