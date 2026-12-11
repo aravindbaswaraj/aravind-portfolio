@@ -2,24 +2,20 @@ import React from 'react'
 
 const SERVICES = [
   {
-    title: 'Frontend Development',
-    body:
-      'React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, and Tailwind CSS for fast, responsive web apps.',
+    title: 'Designing Digital Experiences\nBuilding Them Into Reality.',
+    body: 'Balanced positioning for UI/UX and development.',
   },
   {
-    title: 'Backend & Databases',
-    body:
-      'Node.js, Express.js, REST APIs, Supabase, and PostgreSQL powering scalable server architecture.',
+    title: 'From Ideas to\nIntuitive Experiences.',
+    body: 'Creative, minimal and professional.',
   },
   {
-    title: 'AI & Automation',
-    body:
-      'OpenAI Integration, AI Chatbots, WhatsApp Automation, AI Agents, AI Workflows, and CRM Automation.',
+    title: 'Designing Interfaces.\nDeveloping Possibilities.',
+    body: 'Strong designer + developer identity.',
   },
   {
-    title: 'CMS, SaaS & Dashboards',
-    body:
-      'WordPress, Shopify, custom Admin Dashboards, Authentication systems, and API integrations.',
+    title: 'Where Creativity\nMeets Technology.',
+    body: 'Modern, bold and technology-focused.',
   },
 ];
 
@@ -42,7 +38,7 @@ const SubHeader = () => {
         <div className='about-inline-services__grid'>
           {SERVICES.map((service) => (
             <article key={service.title} className='about-inline-services__item'>
-              <h4>{service.title}</h4>
+              <h4>{service.title.split('\n').map((line, i) => (<span key={i}>{line}{i < service.title.split('\n').length - 1 && <br />}</span>))}</h4>
               <p>{service.body}</p>
             </article>
           ))}
