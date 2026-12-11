@@ -191,7 +191,7 @@ const HeroSection = () => {
           <img
             src="/banner.png"
             alt="Aravind Baswaraj"
-            className="absolute inset-0 -z-10 w-full h-full object-contain object-center"
+            className="absolute inset-0 -z-10 w-full h-full object-cover object-center"
           />
           <video
             ref={videoRef}
