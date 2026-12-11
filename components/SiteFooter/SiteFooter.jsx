@@ -61,7 +61,7 @@ const SiteFooter = () => {
         <div className="footer-brand">
           <h1 className="f-logo">ARAVIND</h1>
           <p className="f-desc">
-            Full-Stack Web Developer & UI/UX Product Builder. <br />
+            UI/UX Designer & Web Developer. <br />
             Transforming ideas into production-ready applications.
           </p>
         </div>

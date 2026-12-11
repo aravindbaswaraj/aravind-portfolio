@@ -187,6 +187,12 @@ const HeroSection = () => {
           ref={videoContainerRef}
           className="absolute inset-0 w-full h-full z-0 overflow-hidden bg-black"
         >
+          {/* Banner image shown until the hero video is added; the video covers it when present */}
+          <img
+            src="/banner.png"
+            alt="Aravind Baswaraj"
+            className="absolute inset-0 -z-10 w-full h-full object-cover object-center"
+          />
           <video
             ref={videoRef}
             src="/hero-bg-video.mp4"
@@ -226,8 +232,7 @@ const HeroSection = () => {
             style={{ fontFamily: "'AeonikBold', 'Neue Montreal', sans-serif" }}
           >
             UI/UX DESIGNER <br />
-            & FULL STACK <br />
-            <span className="text-fg-muted/65 font-bold">UI/UX DESIGNER & WEB DEVELOPER</span>
+            <span className="text-fg-muted/65 font-bold">&amp; WEB DEVELOPER</span>
           </motion.h1>
 
           <motion.p
@@ -235,8 +240,8 @@ const HeroSection = () => {
             className="text-xs sm:text-sm text-fg-muted leading-relaxed mb-8 max-w-[38ch]"
             style={{ fontFamily: "'Neue Montreal', 'Inter', sans-serif" }}
           >
-            Designing beautiful interfaces and building<br />
-            scalable web applications.
+            Designing beyond the interface.<br />
+            Turning complex ideas into intuitive experiences.
           </motion.p>
 
           {/* View Work & Download CV Buttons */}
