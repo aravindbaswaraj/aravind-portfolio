@@ -6,18 +6,18 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const PROJECTS = [
   {
-    name: "Glut AI",
-    href: "https://app.glut.ai",
-    role: "UI/UX Design • Product",
-    kind: "Live",
+    name: "GridAI",
+    href: "",
+    role: "Mobile & Web Application • UI/UX Design",
+    kind: "Web + Mobile",
     note: "A secure, productive way for organizations to communicate with partners, vendors and customers. Designed with Figma, FigJam, Miro and user testing.",
   },
   {
-    name: "Resort Website (Argoby Trance)",
-    href: "https://argobytrance.com",
-    role: "HTML • CSS • JavaScript • Bootstrap",
-    kind: "Live",
-    note: "Visually appealing, user-friendly website showcasing resort amenities and services, with secure account registration and login.",
+    name: "K-Club",
+    href: "",
+    role: "Mobile Application • Streaming Entertainment",
+    kind: "Mobile",
+    note: "Beyond the Final Cut. Experience More. A new perspective on streaming entertainment: an innovative platform that goes beyond traditional movie and show releases, bringing audiences extended footage, unseen moments, and a richer entertainment experience.",
   },
   {
     name: "Aideas Tech Website",
@@ -39,20 +39,6 @@ const PROJECTS = [
     role: "Figma • HTML • CSS • JavaScript • Bootstrap",
     kind: "Live",
     note: "Website for a multimedia-broadcasting production tracking platform that manages data across production stages.",
-  },
-  {
-    name: "IT Monks Solutions",
-    href: "https://itmonkssolutions.com",
-    role: "Figma • HTML • CSS • JavaScript • Bootstrap",
-    kind: "Live",
-    note: "Professional, responsive company website showcasing products, services and company information.",
-  },
-  {
-    name: "PetCare & Training",
-    href: "https://dpawpetcare.com",
-    role: "HTML • CSS • JavaScript • Bootstrap",
-    kind: "Live",
-    note: "Pet-care platform offering care tips, structured training resources, tutorials and scheduling tools.",
   },
 ];
 

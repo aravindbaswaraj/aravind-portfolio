@@ -61,7 +61,7 @@ const SiteFooter = () => {
         <div className="footer-brand">
           <h1 className="f-logo">ARAVIND</h1>
           <p className="f-desc">
-            UI/UX Designer & Web Developer. <br />
+            I'm a UI/UX Designer passionate about transforming complex challenges into beautiful, functional digital experiences. <br />
             Transforming ideas into production-ready applications.
           </p>
         </div>
@@ -69,8 +69,8 @@ const SiteFooter = () => {
           <div className="f-col">
             <h3>EXPLORE PROJECTS</h3>
             <a href="https://aravindbportfolio.netlify.app/" target="_blank" rel="noreferrer">Personal Portfolio</a>
-            <a href="https://educalc-expert0509.vercel.app/" target="_blank" rel="noreferrer">EduCalc</a>
-            <a href="https://postlearn-lake.vercel.app/" target="_blank" rel="noreferrer">PostLearn</a>
+            <a href="#projects-section">GridAI</a>
+            <a href="#projects-section">K-Club</a>
           </div>
           <div className="f-col">
             <h3>CLIENT WORK</h3>
