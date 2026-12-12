@@ -237,7 +237,7 @@ const HeroSection = () => {
 
           <motion.p
             variants={itemVariants}
-            className="text-xs sm:text-sm text-fg-muted leading-relaxed mb-8 max-w-[38ch]"
+            className="text-xs sm:text-sm text-[#d3d3db] dark:text-[#f0f0ff] leading-relaxed mb-8 max-w-[38ch]"
             style={{ fontFamily: "'Neue Montreal', 'Inter', sans-serif" }}
           >
             Designing beyond the interface.<br />
