@@ -13,7 +13,7 @@ const screens = [
   },
   {
     id: "supplier-issue",
-    src: "/figma-screens/grid-ai-retailer-alert.png.b64",
+    src: "/figma-screens/grid-ai-supplier-issue.png.b64",
     label: "02 / RETAILER–DISTRIBUTOR CHAT",
     title: "Make issue reporting easier to follow",
     description:
