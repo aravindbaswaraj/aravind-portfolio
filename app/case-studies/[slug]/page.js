@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CaseStudyGallery from "@/components/CaseStudies/CaseStudyGallery";
 
 const content = {
   "grid-ai": {
@@ -62,6 +63,7 @@ export default function CaseStudyDetail({ params }) {
         <h1>{study.title}<span>.</span></h1>
         <p className="case-detail-intro">{study.intro}</p>
       </header>
+      {params.slug === "grid-ai" && <CaseStudyGallery />}
       <div className="case-detail-layout">
         <aside className="case-detail-aside"><span>PROJECT NOTES</span><p>MY ROLE<br /><strong>{study.role}</strong></p></aside>
         <div className="case-detail-content">
