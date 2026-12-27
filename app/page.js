@@ -10,7 +10,6 @@ import Navbar from "@/components/Navbar/Navbar";
 import ScrollText from "@/components/Navbar/ScrollText";
 import FeaturedWork from "@/components/FeaturedWork/FeaturedWork";
 import HeroSection from "@/components/HeroSection/HeroSection";
-import SmoothScroll from "@/components/SmoothScroll";
 import GradualBlur from "@/components/GradualBlur/GradualBlur";
 import HorizontalScroll from "@/components/HorizontalScroll/HorizontalScroll";
 import Projects from "@/components/Projects/Projects";
@@ -80,7 +79,6 @@ export default function Home() {
   }, []);
 
   return (
-    <SmoothScroll>
     <Suspense
       fallback={
         <div className="w-screen bg-black h-screen text-white text-4xl md:text-7xl lg:text-9xl flex items-center justify-center">
@@ -161,6 +159,5 @@ export default function Home() {
         </div> */}
       </div>
     </Suspense>
-    </SmoothScroll>
   );
 }
