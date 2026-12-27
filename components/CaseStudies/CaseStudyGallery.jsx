@@ -4,28 +4,36 @@ import { useEffect, useState } from "react";
 
 const screens = [
   {
-    id: "retailer-alert",
-    src: "/figma-screens/grid-ai-retailer-alert.png.b64",
-    label: "01 / RETAILER MOBILE",
-    title: "A sales alert with a next step",
+    id: "sales-pace",
+    src: "/figma-screens/grid-ai-sales-pace.png.b64",
+    label: "01 / RETAILER SALES ALERT",
+    title: "Turn the sales gap into an action",
     description:
-      "Performance pace, local best sellers and a clear upstock action are brought together in one retailer-facing view.",
+      "The retailer alert connects expected pace, achieved sales and the gap with local best sellers and a clear upstock action.",
   },
   {
-    id: "retailer-list",
-    src: "/figma-screens/grid-ai-retailer-list.png.b64",
-    label: "02 / PERFORMANCE DETAIL",
-    title: "A clearer view of the sales gap",
+    id: "supplier-issue",
+    src: "/figma-screens/grid-ai-retailer-alert.png.b64",
+    label: "02 / RETAILER–DISTRIBUTOR CHAT",
+    title: "Make issue reporting easier to follow",
     description:
-      "A detailed retailer list makes it easier to compare achieved sales, expected pace and the size of each gap.",
+      "A retailer can report missing stock in chat, with the supplier, affected products and quantities visible in context.",
+  },
+  {
+    id: "talk-to-tso",
+    src: "/figma-screens/grid-ai-talk-to-tso.png.b64",
+    label: "03 / SALES SUPPORT",
+    title: "Bring the next conversation into the flow",
+    description:
+      "The Talk to TSO interaction makes it possible to request support directly from the sales-performance conversation.",
   },
   {
     id: "nsm-chat",
     src: "/figma-screens/grid-ai-nsm-chat.png.b64",
-    label: "03 / LEADERSHIP WORKFLOW",
-    title: "Sales conversations in one place",
+    label: "04 / LEADERSHIP WORKSPACE",
+    title: "Keep leadership conversations connected",
     description:
-      "A leadership-oriented chat view brings team conversations, alerts and follow-ups into the same workspace.",
+      "A leadership-level chat view brings team conversations and sales signals into one working space.",
   },
 ];
 
@@ -49,9 +57,7 @@ export default function CaseStudyGallery() {
           })
         );
 
-        if (!cancelled) {
-          setImages(Object.fromEntries(entries));
-        }
+        if (!cancelled) setImages(Object.fromEntries(entries));
       } catch {
         if (!cancelled) setLoadFailed(true);
       }
@@ -71,8 +77,8 @@ export default function CaseStudyGallery() {
           <h2 id="grid-screen-gallery-title">Inside the product<span>.</span></h2>
         </div>
         <p>
-          A few views from the GRID AI Figma explorations, showing how sales
-          signals become useful actions across different roles.
+          A selection of mobile screens from the GRID AI Figma work, showing how
+          sales intelligence, issue reporting and team support connect.
         </p>
       </div>
 
@@ -83,7 +89,7 @@ export default function CaseStudyGallery() {
               {images[screen.id] ? (
                 <img
                   src={images[screen.id]}
-                  alt={screen.title + " — GRID AI interface design"}
+                  alt={screen.title + " — GRID AI mobile interface design"}
                   loading="lazy"
                 />
               ) : (
@@ -102,9 +108,9 @@ export default function CaseStudyGallery() {
       </div>
 
       <p className="case-screen-disclaimer">
-        These are product design screens from the Figma prototype. Numbers and
-        names visible inside the interface are illustrative sample content, not
-        published business results.
+        These captures are from the GRID AI Figma work. Figures and names shown
+        inside the interfaces are illustrative sample content, not published
+        business results.
       </p>
     </section>
   );
