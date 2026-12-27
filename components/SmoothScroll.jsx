@@ -10,11 +10,6 @@ const SmoothScroll = ({ children }) => {
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
 
-    const isTouch =
-      typeof window !== "undefined" &&
-      (window.matchMedia("(hover: none), (pointer: coarse)").matches ||
-        window.innerWidth < 1024);
-
     const lenis = new Lenis({
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -24,24 +19,24 @@ const SmoothScroll = ({ children }) => {
       touchMultiplier: 1.5,
     });
 
-    // Expose the active Lenis instance globally so other components (e.g. the
-    // navbar menu) can request smooth scroll-to-section animations through
-    // the same engine that's already running. Falling back to native
-    // window.scrollTo would fight Lenis and feel jumpy.
+    // Keep one scroll engine alive at the root layout so route changes do not
+    // leave a stale Lenis ticker behind or strand the next page without scroll.
     if (typeof window !== "undefined") {
       window.__lenis = lenis;
     }
 
-    lenis.on("scroll", ScrollTrigger.update);
+    const updateScrollTrigger = () => ScrollTrigger.update();
+    const raf = (time) => lenis.raf(time * 1000);
 
-    gsap.ticker.add((time) => {
-      lenis.raf(time * 1000);
-    });
-
+    lenis.on("scroll", updateScrollTrigger);
+    gsap.ticker.add(raf);
     gsap.ticker.lagSmoothing(0);
 
     return () => {
+      gsap.ticker.remove(raf);
+      lenis.off("scroll", updateScrollTrigger);
       lenis.destroy();
+
       if (typeof window !== "undefined" && window.__lenis === lenis) {
         delete window.__lenis;
       }
