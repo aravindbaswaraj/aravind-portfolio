@@ -14,6 +14,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import GradualBlur from "@/components/GradualBlur/GradualBlur";
 import HorizontalScroll from "@/components/HorizontalScroll/HorizontalScroll";
 import Projects from "@/components/Projects/Projects";
+import CaseStudiesPreview from "@/components/CaseStudies/CaseStudiesPreview";
 import Contact from "@/components/Contact/Contact";
 import SiteFooter from "@/components/SiteFooter/SiteFooter";
 import gsap from "gsap";
@@ -114,6 +115,7 @@ export default function Home() {
         </div>
 
         <Projects />
+        <CaseStudiesPreview />
 
         <HorizontalScroll />
         <Contact />
