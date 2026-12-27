@@ -1,19 +1,22 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const SmoothScroll = ({ children }) => {
-  useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
+  const pathname = usePathname();
 
-    const isTouch =
-      typeof window !== "undefined" &&
-      (window.matchMedia("(hover: none), (pointer: coarse)").matches ||
-        window.innerWidth < 1024);
+  useEffect(() => {
+    // The portfolio homepage uses Lenis + GSAP for its custom motion.
+    // Case-study routes deliberately use native document scrolling so long
+    // editorial pages and image galleries remain easy to scroll on every device.
+    if (pathname !== "/") return;
+
+    gsap.registerPlugin(ScrollTrigger);
 
     const lenis = new Lenis({
       duration: 1.2,
@@ -24,29 +27,27 @@ const SmoothScroll = ({ children }) => {
       touchMultiplier: 1.5,
     });
 
-    // Expose the active Lenis instance globally so other components (e.g. the
-    // navbar menu) can request smooth scroll-to-section animations through
-    // the same engine that's already running. Falling back to native
-    // window.scrollTo would fight Lenis and feel jumpy.
     if (typeof window !== "undefined") {
       window.__lenis = lenis;
     }
 
-    lenis.on("scroll", ScrollTrigger.update);
+    const updateScrollTrigger = () => ScrollTrigger.update();
+    const raf = (time) => lenis.raf(time * 1000);
 
-    gsap.ticker.add((time) => {
-      lenis.raf(time * 1000);
-    });
-
+    lenis.on("scroll", updateScrollTrigger);
+    gsap.ticker.add(raf);
     gsap.ticker.lagSmoothing(0);
 
     return () => {
+      gsap.ticker.remove(raf);
+      lenis.off("scroll", updateScrollTrigger);
       lenis.destroy();
+
       if (typeof window !== "undefined" && window.__lenis === lenis) {
         delete window.__lenis;
       }
     };
-  }, []);
+  }, [pathname]);
 
   return children;
 };

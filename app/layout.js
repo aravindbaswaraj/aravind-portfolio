@@ -3,6 +3,7 @@ import '@fontsource/inter/500.css'
 import '@fontsource/inter/600.css'
 import '@fontsource/inter/700.css'
 import './globals.css'
+import SmoothScroll from "@/components/SmoothScroll";
 
 // Inter is the single typeface used everywhere on the site. It is bundled from
 // the local @fontsource package so the build never needs to reach Google Fonts.
@@ -40,7 +41,7 @@ export default function RootLayout({ children }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
       </head>
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}><SmoothScroll>{children}</SmoothScroll></body>
     </html>
   )
 }
