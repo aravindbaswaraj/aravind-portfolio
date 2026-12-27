@@ -1642,3 +1642,16 @@ html {
 .case-screen-disclaimer{margin:1.5rem 0 0;color:var(--color-text-muted);font-size:.75rem;line-height:1.6}
 @media(max-width:900px){.case-screen-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-screen-card:last-child{grid-column:1/-1}.case-screen-gallery-heading{grid-template-columns:1fr}}
 @media(max-width:600px){.case-screen-gallery{padding:12vw 6vw}.case-screen-gallery-heading{gap:1rem;margin-bottom:1.5rem}.case-screen-gallery-grid{grid-template-columns:1fr;gap:1rem}.case-screen-card:last-child{grid-column:auto}.case-screen-image{min-height:0;padding:.6rem}.case-screen-image img{max-height:unset;width:min(100%,375px)}.case-screen-loading{min-height:260px}.case-screen-card{padding:.75rem}}
+
+/* GRID AI index cover — real Figma screens in a light device composition */
+.case-grid-cover{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;min-height:clamp(320px,42vw,590px);background:linear-gradient(135deg,#e8f6ef 0%,#edf0ff 100%);isolation:isolate}
+.case-grid-cover .case-card-number{color:#25313a}
+.case-grid-cover-device{position:absolute;width:clamp(150px,18vw,230px);height:auto;padding:8px;border:1px solid rgba(24,35,54,.14);border-radius:24px;background:#fff;box-shadow:0 24px 65px rgba(19,31,51,.2);overflow:hidden}
+.case-grid-cover-device img{display:block;width:100%;height:auto;border-radius:16px;object-fit:contain}
+.case-grid-cover-device--main{z-index:3;width:clamp(178px,21vw,270px);transform:translateY(1%)}
+.case-grid-cover-device--left{z-index:2;transform:translateX(-78%) translateY(7%) rotate(-9deg) scale(.88)}
+.case-grid-cover-device--right{z-index:1;transform:translateX(78%) translateY(7%) rotate(9deg) scale(.88)}
+.case-grid-cover--loading{display:grid;place-items:center;background:linear-gradient(135deg,#e8f6ef,#edf0ff)}
+.case-grid-cover--loading>span{color:#25313a;font-size:.7rem;letter-spacing:.2em}
+.case-grid-cover .case-card-open{z-index:4;color:#17212b;border-color:rgba(23,33,43,.32);background:rgba(255,255,255,.7)}
+@media(max-width:768px){.case-grid-cover,.case-index-card:first-child .case-grid-cover{min-height:clamp(300px,80vw,430px)}.case-grid-cover-device{width:clamp(130px,35vw,175px);padding:6px;border-radius:20px}.case-grid-cover-device img{border-radius:13px}.case-grid-cover-device--main{width:clamp(160px,42vw,205px)}.case-grid-cover-device--left{transform:translateX(-63%) translateY(6%) rotate(-9deg) scale(.84)}.case-grid-cover-device--right{transform:translateX(63%) translateY(6%) rotate(9deg) scale(.84)}}
