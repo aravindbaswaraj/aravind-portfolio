@@ -87,6 +87,7 @@ const Menu = ({ open, onOutsideClick, onClose }) => {
     { label: "HOME", target: "top" },
     { label: "ABOUT", target: "about" },
     { label: "WORK", target: "projects-section" },
+    { label: "CASE STUDIES", target: "case-studies" },
     { label: "CONTACT", target: "contact-section" },
   ];
 

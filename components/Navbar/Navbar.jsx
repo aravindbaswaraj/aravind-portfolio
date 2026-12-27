@@ -38,6 +38,7 @@ const MOBILE_NAV_ITEMS = [
   { label: "HOME", target: "top" },
   { label: "ABOUT", target: "about" },
   { label: "WORK", target: "projects-section" },
+  { label: "CASE STUDIES", target: "case-studies" },
   { label: "CONTACT", target: "contact-section" },
 ];
 
