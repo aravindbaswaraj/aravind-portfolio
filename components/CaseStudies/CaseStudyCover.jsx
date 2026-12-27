@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 const screenFiles = [
   "/figma-screens/grid-ai-sales-pace.png.b64",
-  "/figma-screens/grid-ai-retailer-alert.png.b64",
+  "/figma-screens/grid-ai-supplier-issue.png.b64",
   "/figma-screens/grid-ai-talk-to-tso.png.b64",
 ];
 
