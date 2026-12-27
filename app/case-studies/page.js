@@ -3,6 +3,7 @@
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
 import gsap from "gsap";
+import CaseStudyCover from "@/components/CaseStudies/CaseStudyCover";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const studies = [
@@ -38,17 +39,21 @@ export default function CaseStudiesPage() {
       <section className="case-index-grid" aria-label="Selected case studies">
         {studies.map((study) => (
           <Link href={"/case-studies/"+study.slug} className={"case-index-card case-"+study.tone} key={study.slug}>
-            <div className="case-card-visual">
-              <span className="case-card-number">{study.id}</span>
-              <div className="case-visual-orbit case-orbit-one" />
-              <div className="case-visual-orbit case-orbit-two" />
-              <div className="case-visual-panel">
-                <span>{study.type.split(" · ")[0]}</span>
-                <strong>{study.title}</strong>
-                <small>PRODUCT EXPERIENCE / {study.id}</small>
+            {study.slug === "grid-ai" ? (
+              <CaseStudyCover />
+            ) : (
+              <div className="case-card-visual">
+                <span className="case-card-number">{study.id}</span>
+                <div className="case-visual-orbit case-orbit-one" />
+                <div className="case-visual-orbit case-orbit-two" />
+                <div className="case-visual-panel">
+                  <span>{study.type.split(" · ")[0]}</span>
+                  <strong>{study.title}</strong>
+                  <small>PRODUCT EXPERIENCE / {study.id}</small>
+                </div>
+                <span className="case-card-open"><Arrow /></span>
               </div>
-              <span className="case-card-open"><Arrow /></span>
-            </div>
+            )}
             <div className="case-card-copy">
               <div><p className="case-eyebrow">{study.type}</p><h2>{study.title}</h2></div>
               <p className="case-card-summary">{study.description}</p>
