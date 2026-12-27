@@ -1,13 +1,21 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const SmoothScroll = ({ children }) => {
+  const pathname = usePathname();
+
   useEffect(() => {
+    // The portfolio homepage uses Lenis + GSAP for its custom motion.
+    // Case-study routes deliberately use native document scrolling so long
+    // editorial pages and image galleries remain easy to scroll on every device.
+    if (pathname !== "/") return;
+
     gsap.registerPlugin(ScrollTrigger);
 
     const lenis = new Lenis({
@@ -19,8 +27,6 @@ const SmoothScroll = ({ children }) => {
       touchMultiplier: 1.5,
     });
 
-    // Keep one scroll engine alive at the root layout so route changes do not
-    // leave a stale Lenis ticker behind or strand the next page without scroll.
     if (typeof window !== "undefined") {
       window.__lenis = lenis;
     }
@@ -41,7 +47,7 @@ const SmoothScroll = ({ children }) => {
         delete window.__lenis;
       }
     };
-  }, []);
+  }, [pathname]);
 
   return children;
 };
